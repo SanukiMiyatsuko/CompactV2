@@ -1,0 +1,11 @@
+name = "CompactV2"
+version = "0.1.0"
+defaultTargets = ["CompactV2"]
+
+[[lean_lib]]
+name = "CompactV2"
+globs = ["CompactV2.+"]
+
+[[lean_lib]]
+name = "MahloV2"
+globs = ["MahloV2.+"]
